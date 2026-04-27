@@ -1,13 +1,5 @@
 <template>
   <q-layout view="hHh Lpr fFf">
-    <!-- Header -->
-    <q-header elevated class="bg-primary text-white">
-      <q-toolbar>
-        <q-toolbar-title>
-          Aplikasi Saya
-        </q-toolbar-title>
-      </q-toolbar>
-    </q-header>
 
     <!-- Konten utama -->
     <q-page-container>

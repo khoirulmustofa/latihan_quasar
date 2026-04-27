@@ -23,6 +23,7 @@ const routes: RouteRecordRaw[] = [
       { path: 'profile', component: () => import('pages/ProfilePage.vue') },
     ],
   },
+  
   {
     path: '/:catchAll(.*)*',
     component: () => import('pages/ErrorNotFound.vue'),
